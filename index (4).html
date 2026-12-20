@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Portfolio</title>
+<meta name="description" content="Personal e-portfolio: photo carousel of coursework, about me, presentations and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="#top" id="brandLink">Your Name</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#about">About</a><a href="#gallery">Coursework</a><a href="#work" id="navWork">Files</a><a href="#contact" id="navContact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <div class="eyebrow" id="vRole"></div>
+      <h1 id="vName"></h1>
+      <p id="vTag"></p>
+      <a class="btn primary" href="#about">Next: About →</a>
+    </div>
+    <div class="portrait" id="portrait"><img id="vPhoto" alt="Portrait"></div>
+  </section>
+
+  <section class="sec" id="about" aria-labelledby="ah">
+    <div class="eyebrow">About me</div>
+    <div class="sec-h"><h2 id="ah">A little about me</h2></div>
+    <div class="bio" id="bio"></div>
+    <div class="facts" id="facts"></div>
+    <a class="btn primary" href="#gallery">Next: Projects →</a>
+  </section>
+
+  <section class="sec" id="gallery" aria-labelledby="gh">
+    <div class="eyebrow" id="cLabel">Course</div>
+    <div class="sec-h"><h2 id="gh" class="big"></h2><p class="sub" id="cSub"></p></div>
+    <div class="car">
+      <div class="track" id="track" tabindex="0" aria-label="Photo carousel, use left and right arrow keys"></div>
+      <button class="arrow prev" id="prev" aria-label="Previous photo" hidden>&#8592;</button>
+      <button class="arrow next" id="next" aria-label="Next photo" hidden>&#8594;</button>
+    </div>
+    <div class="dots" id="dots"></div>
+  </section>
+
+  <section class="sec" id="work" aria-labelledby="wh">
+    <div class="sec-h"><h2 id="wh">Presentations &amp; files</h2></div>
+    <ul class="files" id="files"></ul>
+  </section>
+
+  <section class="contact-sec" id="contact" aria-labelledby="kh">
+    <div class="contact-in">
+      <div>
+        <div class="eyebrow light">Contact</div>
+        <h2 id="kh">Let's connect</h2>
+        <p>Thank you for visiting my portfolio. I'd love to hear what you think.</p>
+      </div>
+      <div class="cdetails" id="cdetails"></div>
+    </div>
+    <a class="btn light" href="#top">Back to top ↑</a>
+  </section>
+</main>
+
+<footer class="foot"><span id="footName"></span><span>E-Portfolio</span></footer>
+
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
